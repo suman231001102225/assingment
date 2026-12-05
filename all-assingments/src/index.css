@@ -1,0 +1,40 @@
+:root {
+  font-family: 'Aptos', 'Segoe UI', sans-serif;
+  color: #233b57;
+  background: #f5f8fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --text: #52667d;
+  --text-strong: #173252;
+  --blue: #2265d5;
+  --blue-light: #eaf2ff;
+  --line: #e4ebf3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: #cfe2ff;
+  color: #173252;
+}

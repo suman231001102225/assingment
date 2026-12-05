@@ -1,0 +1,15 @@
+export const assignments = [
+  { id: 1, title: 'Personal Portfolio', subtitle: 'React environment, reusable components, and responsive layout', ready: true },
+  { id: 2, title: 'Student Portal', subtitle: 'Props, reusable cards, and CGPA sorting', ready: true },
+  { id: 3, title: 'Employee Directory', subtitle: 'State, events, search, filters, and CRUD', ready: true },
+  { id: 4, title: 'Weather Dashboard', subtitle: 'OpenWeatherMap, async data, loading, and errors', ready: true },
+  { id: 5, title: 'Shopping Cart', subtitle: 'Reducer, context, coupons, and GST', ready: true },
+  { id: 6, title: 'Task Manager', subtitle: 'Nested routes, task details, and protected views', ready: true },
+  { id: 7, title: 'Authentication System', subtitle: 'Login, session persistence, and password strength', ready: true },
+  { id: 8, title: 'Expense Tracker', subtitle: 'Local storage, charts, filters, and CSV export', ready: true },
+  { id: 9, title: 'Blog Application', subtitle: 'Axios CRUD with a JSON Server API', ready: true },
+  { id: 10, title: 'Movie Search', subtitle: 'OMDb search, details, pagination, and favorites', ready: true },
+  { id: 11, title: 'Order Analytics', subtitle: 'Recharts, Material UI, and interactive filters', ready: true },
+  { id: 12, title: 'Redux E-Commerce', subtitle: 'RTK store, async catalog, cart, auth, and checkout', ready: true },
+  { id: 13, title: 'Attendance Management', subtitle: 'Redux students, attendance reports, charts, and CSV', ready: true },
+]
